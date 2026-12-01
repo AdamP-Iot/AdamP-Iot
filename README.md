@@ -1,5 +1,21 @@
-# 💫 About Me:
-Jsem ambiciózní člověk, který se neustále učí nové věci. Mám rád výzvy, aktivně se snažím zlepšovat ve svém oboru a rozšiřovat své dovednosti.<br><br>Jsem klidné povahy, týmový hráč a potrpím si na dochvilnosti.<br><br>Mezi mé koníčky patří především programování, web design a kulturistika.
+## Hi, I'm Adam 👋
+
+I study Applied Informatics at the University of Hradec Králové (Czech Republic).
+I like building things that run on real hardware -> mostly IoT, networking and web.
+
+**What I've built**
+
+- **IoT monitoring device for production lines** – ESP32-based, made for Röchling Industrial.
+  3rd place in the regional round of SOČ (Czech student research competition).
+- **(https://adamp-iot.github.io/)** – my personal website
+
+**Currently learning:** Back-end development in .NET and proper Networking skills.
+
+**Tech:** C# · C++ · Java · Python · HTML/CSS/JS · React · SQL/NoSQL · ESP32 · Raspberry Pi
+
+**Off the keyboard:** gym and bodybuilding 🏋️
+
+📫 [LinkedIn]((https://www.linkedin.com/in/adam-picka-798194388)) · adam.picka2@seznam.cz
 
 
 ## 🌐 Socials:
