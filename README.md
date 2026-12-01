@@ -15,7 +15,7 @@ I like building things that run on real hardware -> mostly IoT, networking and w
 
 **Off the keyboard:** gym and bodybuilding 🏋️
 
-📫 [LinkedIn]((https://www.linkedin.com/in/adam-picka-798194388)) · adam.picka2@seznam.cz
+📫 [LinkedIn]([(https://www.linkedin.com/in/adam-picka-798194388)](https://www.linkedin.com/in/adam-picka-798194388/)) · adam.picka2@seznam.cz
 
 
 ## 🌐 Socials:
